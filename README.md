@@ -10,7 +10,8 @@ Official public architecture, privacy, and product verification repository for *
 ## Company & Founder
 
 - **Legal Entity:** YOURSELF - Einzelunternehmen Daniel Müller (Sole Proprietorship)
-- **Founder:** Daniel Müller ([LinkedIn Profile](https://www.linkedin.com/in/daniel-m%C3%BCller-6290471b1/))
+- **Founder:** Daniel Müller ([Personal LinkedIn](https://www.linkedin.com/in/daniel-m%C3%BCller-6290471b1/))
+- **Company LinkedIn:** [YOURSELF on LinkedIn](https://www.linkedin.com/company/yourself-hypnosis/)
 - **Founded:** June 2025, Bad Vilbel, Germany
 - **VAT ID:** DE328488003
 - **Contact:** `hello@yourself-hypnosis.com`
